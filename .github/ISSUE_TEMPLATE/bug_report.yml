@@ -1,0 +1,44 @@
+name: Something does not work
+description: Report a problem with the app
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please do not post passwords, addresses or other personal data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Philips device
+      placeholder: Somneo HF3671/01
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: App version
+      description: In Homey under Apps, Philips Smart Devices.
+      placeholder: 2.0.0
+    validations:
+      required: true
+  - type: input
+    id: homey
+    attributes:
+      label: Homey model and version
+      placeholder: Homey Pro (Early 2023), 12.9.0
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (version 2 and later)
+      description: >-
+        In the device settings run the maintenance action "Collect diagnostics", then copy the
+        text from "Diagnostics". Look through it before you post it.
+      render: json

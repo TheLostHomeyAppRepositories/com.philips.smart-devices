@@ -1,0 +1,16 @@
+name: Idea or new device
+description: Suggest a feature or ask for support of another Philips device
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to have?
+      description: Tell what you want to achieve with it, not only how it should look.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Philips device
+      placeholder: Model number, if it is about a device
